@@ -35,3 +35,7 @@
 - [初始归档后的追加日志](../conversations/2026-12-25-codex-window-log.md)
 - 用户将维护范围明确为当前 Codex 窗口。按轮保存对话摘要与重要记忆，执行依赖本窗口 Agent 和 GitHub 工具可用。
 - 已建立处理消息时写入的约定，后台同步仍未配置。完整逐字导出仍未实现。
+
+## 其他 Agent 接入
+
+接入步骤、可复制提示词、权限和验证方法见 [其他 Agent 接入说明](../docs/agent-onboarding.md)。尚未确认任何其他 Agent 已完成接入。
